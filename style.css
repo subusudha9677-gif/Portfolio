@@ -1,43 +1,28 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aakash Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
 
-    <h1>Aakash</h1>
+h1 {
+    color: #0077cc;
+}
 
-    <p>Welcome to My Portfolio Website</p>
+h2 {
+    color: #333;
+}
 
-    <hr>
+p {
+    font-size: 18px;
+}
 
-    <h2>About Me</h2>
+ul {
+    list-style: none;
+    padding: 0;
+}
 
-    <p>
-        Hi! I'm Aakash.
-        I am a student.
-        I am learning Web Development.
-        I love creating websites using HTML, CSS and JavaScript.
-    </p>
-
-    <hr>
-
-    <h2>Skills</h2>
-
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-    </ul>
-
-    <hr>
-
-    <h2>Contact</h2>
-
-    <p>Email: Aakash@example.com</p>
-
-</body>
-</html>
+li {
+    padding: 8px;
+}
